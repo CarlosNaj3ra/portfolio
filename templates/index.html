@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Hola, soy Carlos 👋</h1>
+
+<p class="lead">
+Ingeniero interesado en Python, automatización y computer vision.
+</p>
+
+<h2 class="mt-5">Mis proyectos</h2>
+
+<div class="row">
+
+{% for project in projects %}
+
+<div class="col-md-4">
+<div class="card">
+<div class="card-body">
+
+<h5 class="card-title">{{ project.title }}</h5>
+
+<p class="card-text">
+{{ project.description }}
+</p>
+
+</div>
+</div>
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

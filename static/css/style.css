@@ -1,0 +1,125 @@
+/* ===== GENERAL ===== */
+
+body{
+    background-color: #0b0c10;
+    color: white;
+    font-family: monospace;
+}
+
+
+/* ===== MATRIX BACKGROUND ===== */
+
+#matrix-bg{
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+    border-bottom:1px solid #1f2833;
+}
+
+
+/* ===== CONTENT CONTAINER ===== */
+
+.container{
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ===== CARDS ===== */
+
+.card{
+    background-color:#1f2833;
+    border:1px solid #45a29e;
+    color:white;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow:0px 0px 15px #45a29e;
+}
+
+
+/* ===== TITLES ===== */
+
+h1,h2,h3{
+    color:#66fcf1;
+}
+
+
+/* ===== BUTTONS ===== */
+
+.btn-primary{
+    background-color:#45a29e;
+    border:none;
+}
+
+.btn-primary:hover{
+    background-color:#66fcf1;
+    color:black;
+}
+
+
+/* ===== LINKS ===== */
+
+a{
+    color:#66fcf1;
+}
+
+a:hover{
+    color:white;
+}
+
+
+/* ===== FOOTER (por si lo agregamos luego) ===== */
+
+footer{
+    margin-top:50px;
+    border-top:1px solid #1f2833;
+    padding:20px;
+    text-align:center;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero{
+    padding-top:120px;
+    padding-bottom:120px;
+}
+
+.hero-title{
+    font-size:60px;
+    font-weight:bold;
+    color:#66fcf1;
+}
+
+.hero-subtitle{
+    font-size:22px;
+    margin-top:20px;
+    color:#c5c6c7;
+}
+
+.hero-description{
+    margin-top:15px;
+    font-size:18px;
+    color:#9aa0a6;
+}
+
+/* ===== SKILLS SECTION ===== */
+
+.skills-section{
+    margin-top:120px;
+}
+
+.skills-section h2{
+    color:#66fcf23e;
+}

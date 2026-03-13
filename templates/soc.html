@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>SOC Tools</h1>
+
+<div class="row">
+
+{% for tool in tools %}
+
+<div class="col-md-4">
+<div class="card">
+<div class="card-body">
+
+<h5>{{ tool.title }}</h5>
+<p>{{ tool.description }}</p>
+
+</div>
+</div>
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}
